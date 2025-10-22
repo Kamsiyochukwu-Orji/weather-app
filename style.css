@@ -1,0 +1,61 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+body {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  justify-content: center;
+  align-items: center;
+}
+
+main {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  row-gap: 10px;
+}
+
+ul {
+  list-style: none;
+}
+
+.mt-3 {
+  width: 100%;
+}
+
+.btn {
+  padding: 10px 15px;
+  background-color: rgba(15, 15, 15, 0.938);
+  border: none;
+  color: white;
+  border-radius: 4px;
+}
+
+.card-deck {
+  text-align: center;
+}
+
+.card-header {
+  background-color: rgba(128, 128, 128, 0.418);
+  padding: 10px;
+  border-radius: 3px;
+}
+
+.form-control {
+  padding: 8px 5px;
+}
+#city-input,
+#weather-output {
+  max-width: 400px;
+  margin: 0 auto;
+}
+
+.banner {
+  color: #ffd23f;
+  font-family: sans-serif;
+}
